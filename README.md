@@ -1,9 +1,9 @@
 # 👋 Hey, I'm Diksha!
 
-### 💻 Computer Science Engineer | Full-Stack Developer | AI Enthusiast
+### 💻 Full-Stack Developer | Backend Developer
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=7C3AED&center=true&vCenter=true&width=650&lines=Full-Stack+Developer+%F0%9F%92%BB;AI+%26+ML+Enthusiast+%F0%9F%A4%96;Building+Real-World+Projects+%F0%9F%9A%80;Always+Learning+%F0%9F%8C%B1" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=7C3AED&center=true&vCenter=true&width=650&lines=Full-Stack+Developer+%F0%9F%92%BB;Backend+Developer+%E2%9A%99%EF%B8%8F;Building+Real-World+Projects+%F0%9F%9A%80;Always+Learning+%F0%9F%8C%B1" />
 </p>
 
 ---
@@ -12,7 +12,7 @@
 
 🎓 Computer Science Engineer passionate about building useful and creative software.
 
-💻 Interested in **Full-Stack Web Development, AI/ML, and UI development**.
+💻 Interested in **Full-Stack Development, Artificial Intelligence, and UI Development**.
 
 🚀 I enjoy turning ideas into working projects and understanding how technologies work **under the hood**, not just using them.
 
@@ -26,20 +26,12 @@
 
 ## 🛠️ Tech Stack
 
-### 💻 Languages
-
-<p>
-  <img src="https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white"/>
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black"/>
-</p>
-
 ### 🌐 Frontend
 
 <p>
   <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white"/>
   <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white"/>
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black"/>
   <img src="https://img.shields.io/badge/Bootstrap-7952B3?style=for-the-badge&logo=bootstrap&logoColor=white"/>
   <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB"/>
 </p>
@@ -51,27 +43,11 @@
   <img src="https://img.shields.io/badge/Express.js-000000?style=for-the-badge&logo=express&logoColor=white"/>
 </p>
 
-### 🗄️ Databases & ORM
+### 🗄️ Databases
 
 <p>
   <img src="https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white"/>
   <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Drizzle_C4F3FF?style=for-the-badge&logo=drizzle&logoColor=black"/>
-</p>
-
-### 🤖 AI / Machine Learning / Computer Vision
-
-<p>
-  <img src="https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white"/>
-  <img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white"/>
-  <img src="https://img.shields.io/badge/OpenCV-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white"/>
-</p>
-
-### 📱 Other Technologies
-
-<p>
-  <img src="https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Android_Studio-3DDC84?style=for-the-badge&logo=android-studio&logoColor=white"/>
 </p>
 
 ### 🔧 Tools
@@ -102,24 +78,6 @@ A full-stack URL shortening API built from the ground up.
 * ↪️ Short URL redirection
 
 **Tech:** Node.js • Express.js • PostgreSQL • Drizzle ORM • JWT
-
----
-
-### 🎓 StudentHub
-
-A student productivity platform designed to bring useful study tools into one place.
-
-**Planned / built features include:**
-
-* 📊 Study dashboard
-* 📝 Notes
-* ✅ Task management
-* 🗓️ Timetable
-* ⏱️ Pomodoro timer
-* 📚 Study resources
-* 📈 Progress tracking
-
-**Tech:** HTML • CSS • JavaScript • React • Node.js • Express.js • MongoDB
 
 ---
 
@@ -171,7 +129,6 @@ I'm especially interested in understanding **why things work**, rather than only
 ```text
 🌐 Full-Stack Development
 🤖 Artificial Intelligence
-🧠 Machine Learning
 🎨 UI / UX & Design Systems
 🛠️ Developer Tools
 📦 Reusable Libraries
