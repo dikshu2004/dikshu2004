@@ -2,22 +2,25 @@
 
 ### 💻 Computer Science Engineer | Full-Stack Developer | AI Enthusiast
 
-> 🚀 Building things, breaking things, learning things — and doing it all over again.
-
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=7C3AED&center=true&vCenter=true&width=600&lines=Full-Stack+Developer+%F0%9F%92%BB;AI+%26+ML+Enthusiast+%F0%9F%A4%96;Always+Learning+%F0%9F%8C%B1;Building+%26+Creating+%F0%9F%9A%80" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=7C3AED&center=true&vCenter=true&width=650&lines=Full-Stack+Developer+%F0%9F%92%BB;AI+%26+ML+Enthusiast+%F0%9F%A4%96;Building+Real-World+Projects+%F0%9F%9A%80;Always+Learning+%F0%9F%8C%B1" />
 </p>
 
 ---
 
 ## 🌸 About Me
 
-* 🎓 Computer Science Engineer
-* 💻 Interested in **Full-Stack Development**
-* 🤖 Exploring **AI & Machine Learning**
-* 🌱 Currently improving my **React + Node.js** skills
-* 🛠️ I enjoy building projects that solve real problems
-* 🎯 Goal: Keep learning, building, and becoming a better developer
+🎓 Computer Science Engineer passionate about building useful and creative software.
+
+💻 Interested in **Full-Stack Web Development, AI/ML, and UI development**.
+
+🚀 I enjoy turning ideas into working projects and understanding how technologies work **under the hood**, not just using them.
+
+🌱 Currently strengthening my skills in **React, Node.js, backend development, DSA, and modern web development**.
+
+🎨 Currently exploring how UI libraries like Bootstrap work internally while building my own UI library — **UIForge**.
+
+💡 I believe in learning by building, experimenting, breaking things, fixing them, and improving along the way.
 
 ---
 
@@ -32,7 +35,7 @@
   <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black"/>
 </p>
 
-### 🎨 Frontend
+### 🌐 Frontend
 
 <p>
   <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white"/>
@@ -48,19 +51,27 @@
   <img src="https://img.shields.io/badge/Express.js-000000?style=for-the-badge&logo=express&logoColor=white"/>
 </p>
 
-### 🗄️ Databases
+### 🗄️ Databases & ORM
 
 <p>
   <img src="https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white"/>
   <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Drizzle_C4F3FF?style=for-the-badge&logo=drizzle&logoColor=black"/>
 </p>
 
-### 🤖 AI / Computer Vision
+### 🤖 AI / Machine Learning / Computer Vision
 
 <p>
   <img src="https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white"/>
   <img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white"/>
   <img src="https://img.shields.io/badge/OpenCV-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white"/>
+</p>
+
+### 📱 Other Technologies
+
+<p>
+  <img src="https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Android_Studio-3DDC84?style=for-the-badge&logo=android-studio&logoColor=white"/>
 </p>
 
 ### 🔧 Tools
@@ -78,7 +89,17 @@
 
 ### 🔗 URL Shortener
 
-> A full-stack URL shortening service with authentication and database integration.
+A full-stack URL shortening API built from the ground up.
+
+**Features:**
+
+* 🔐 User signup & login
+* 🎟️ JWT authentication
+* 🛡️ Authentication middleware
+* 🔗 Create short URLs
+* 📋 Get user's URLs
+* 🗑️ Delete URLs
+* ↪️ Short URL redirection
 
 **Tech:** Node.js • Express.js • PostgreSQL • Drizzle ORM • JWT
 
@@ -86,17 +107,76 @@
 
 ### 🎓 StudentHub
 
-> A student productivity platform designed to bring study tools into one place.
+A student productivity platform designed to bring useful study tools into one place.
 
-**Tech:** HTML • CSS • JavaScript • React • Node.js
+**Planned / built features include:**
+
+* 📊 Study dashboard
+* 📝 Notes
+* ✅ Task management
+* 🗓️ Timetable
+* ⏱️ Pomodoro timer
+* 📚 Study resources
+* 📈 Progress tracking
+
+**Tech:** HTML • CSS • JavaScript • React • Node.js • Express.js • MongoDB
 
 ---
 
 ### 🧠 SensiQ
 
-> An inclusive e-learning project combining AI, computer vision and web technologies.
+An inclusive e-learning project combining web development with AI and computer vision to create a more accessible learning experience.
 
-**Tech:** Python • AI/ML • OpenCV • TensorFlow/PyTorch • React • Node.js
+**Tech:** Python • TensorFlow/PyTorch • OpenCV • React • Node.js • MongoDB
+
+---
+
+### 🎨 UIForge
+
+A custom UI/CSS library inspired by the internal architecture of libraries such as Bootstrap.
+
+The goal is not simply to copy an existing framework, but to understand **how a CSS framework is designed internally** and build my own system.
+
+Currently exploring:
+
+* 🎨 Color systems
+* 📐 Grid system
+* 📏 Spacing utilities
+* 🧩 Utility classes
+* 🌈 Custom themes
+* 🛠️ SCSS architecture
+* 📦 Reusable components
+
+**Tech:** HTML • CSS • JavaScript • SCSS • Vite
+
+---
+
+## 🌱 Currently Learning
+
+```text
+React.js
+Node.js & Express.js
+Backend Development
+DSA & Problem Solving
+SCSS & CSS Architecture
+UI Library Architecture
+```
+
+I'm especially interested in understanding **why things work**, rather than only memorizing how to use them.
+
+---
+
+## 🧩 What I'm Interested In
+
+```text
+🌐 Full-Stack Development
+🤖 Artificial Intelligence
+🧠 Machine Learning
+🎨 UI / UX & Design Systems
+🛠️ Developer Tools
+📦 Reusable Libraries
+💡 Real-World Problem Solving
+```
 
 ---
 
@@ -117,42 +197,64 @@
 
 ---
 
-## 🌱 Currently Learning
+## 🐍 My Contributions
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/platane/snk/output/github-contribution-grid-snake.svg" alt="GitHub contribution snake animation"/>
+</p>
+
+---
+
+## 🎯 My Developer Journey
 
 ```text
-React.js        ███████████████░░░  80%
-Node.js         ██████████████░░░░  75%
-Backend         ████████████░░░░░░  65%
-DSA             ██████████░░░░░░░░  55%
-System Design   ███████░░░░░░░░░░░  40%
+Learn
+  ↓
+Build
+  ↓
+Break Things
+  ↓
+Debug
+  ↓
+Understand
+  ↓
+Build Better
+  ↓
+Repeat 🔁
 ```
 
 ---
 
-## 🎯 2026 Goals
+## 📌 2026 Goals
 
-* 🚀 Become a stronger Full-Stack Developer
-* ⚛️ Build more projects with React
-* 🧩 Improve DSA & problem solving
+* 🚀 Become a strong Full-Stack Developer
+* ⚛️ Build production-ready React applications
+* 🔧 Strengthen backend development
+* 🧩 Improve DSA & problem-solving skills
+* 🎨 Build and improve UIForge
 * 🤖 Explore practical AI applications
-* 💼 Land my first developer role
-* 🌱 Keep learning consistently
+* 💼 Start my professional software development career
+* 🌱 Stay consistent with learning and building
 
 ---
 
 ## 🤝 Let's Connect
 
 <p align="center">
+  <a href="https://github.com/YOUR_USERNAME">
+    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
+  </a>
   <a href="https://www.linkedin.com/">
     <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
-  </a>
-  <a href="https://github.com/">
-    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
   </a>
 </p>
 
 ---
 
 <p align="center">
-  ✨ <i>Code. Learn. Build. Repeat.</i> ✨
+  ✨ <b>Code • Learn • Build • Repeat</b> ✨
+</p>
+
+<p align="center">
+  Thanks for stopping by! 💜
 </p>
