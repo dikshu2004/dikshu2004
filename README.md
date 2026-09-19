@@ -1,217 +1,124 @@
-# 👋 Hey, I'm Diksha!
+<div align="center">
 
-### 💻 Full-Stack Developer | Backend Developer
+# 👋 Hey there, I'm Diksha!
+
+### 💻 Full-Stack Developer & Backend Enthusiast
+
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3000&pause=1000&color=9333EA&center=true&vcenter=true&width=500&lines=Full-Stack+Developer;Passionate+about+System+Architectures;Building+UIForge+from+scratch;Turning+ideas+into+scalable+code)](https://git.io/typing-svg)
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=7C3AED&center=true&vCenter=true&width=650&lines=Full-Stack+Developer+%F0%9F%92%BB;Backend+Developer+%E2%9A%99%EF%B8%8F;Building+Real-World+Projects+%F0%9F%9A%80;Always+Learning+%F0%9F%8C%B1" />
+  <a href="https://github.com/dikshu2004">
+    <img src="https://img.shields.io/github/followers/dikshu2004?label=Followers&style=for-the-badge&color=8B5CF6&logo=github" alt="Followers" />
+  </a>
+  <a href="mailto:your-email@example.com">
+    <img src="https://img.shields.io/badge/Email-Get%20In%20Touch-blueviolet?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+  </a>
+  <a href="https://linkedin.com/in/your-profile">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  </a>
 </p>
 
 ---
 
+</div>
+
 ## 🌸 About Me
 
-🎓 Computer Science Engineer passionate about building useful and creative software.
+🎓 **Computer Science Engineer** passionate about designing efficient backends and delightful web interfaces.
 
-💻 Interested in **Full-Stack Development, Artificial Intelligence, and UI Development**.
-
-🚀 I enjoy turning ideas into working projects and understanding how technologies work **under the hood**, not just using them.
-
-🌱 Currently strengthening my skills in **React, Node.js, backend development, DSA, and modern web development**.
-
-🎨 Currently exploring how UI libraries like Bootstrap work internally while building my own UI library — **UIForge**.
-
-💡 I believe in learning by building, experimenting, breaking things, fixing them, and improving along the way.
+* 💻 **What I Do:** Build full-stack applications with deep interest in backend systems, AI integration, and UI component architecture.
+* 🚀 **My Philosophy:** I don't just use tools—I dig deep to understand how technologies work **under the hood**.
+* 🎨 **Current Focus:** Deconstructing modern CSS frameworks (like Bootstrap) by engineering my own UI framework: **[UIForge](https://github.com/dikshu2004/UIforge)**.
+* 💡 **Core Mindset:** *Learn by building, experiment fearlessly, break things, fix them, and continuously iterate.*
 
 ---
 
 ## 🛠️ Tech Stack
 
+<div align="center">
+
 ### 🌐 Frontend
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![Sass](https://img.shields.io/badge/Sass-CC6699?style=for-the-badge&logo=sass&logoColor=white)
+![Vite](https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white)
+![Bootstrap](https://img.shields.io/badge/Bootstrap-7952B3?style=for-the-badge&logo=bootstrap&logoColor=white)
 
-<p>
-  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white"/>
-  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white"/>
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black"/>
-  <img src="https://img.shields.io/badge/Bootstrap-7952B3?style=for-the-badge&logo=bootstrap&logoColor=white"/>
-  <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB"/>
-</p>
+### ⚙️ Backend & APIs
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
+![Express.js](https://img.shields.io/badge/Express.js-000000?style=for-the-badge&logo=express&logoColor=white)
+![REST APIs](https://img.shields.io/badge/REST_APIs-005571?style=for-the-badge&logo=fastapi&logoColor=white)
+![JWT](https://img.shields.io/badge/JWT-black?style=for-the-badge&logo=jsonwebtokens)
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 
-### ⚙️ Backend
+### 🗄️ Databases & ORM
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white)
+![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
+![Drizzle ORM](https://img.shields.io/badge/Drizzle_ORM-C5F74F?style=for-the-badge&logo=drizzle&logoColor=black)
 
-<p>
-  <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=node.js&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Express.js-000000?style=for-the-badge&logo=express&logoColor=white"/>
-</p>
+### 🔧 Developer Tools
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white)
+![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
+![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
+![npm](https://img.shields.io/badge/npm-CB3837?style=for-the-badge&logo=npm&logoColor=white)
 
-### 🗄️ Databases
-
-<p>
-  <img src="https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white"/>
-  <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white"/>
-</p>
-
-### 🔧 Tools
-
-<p>
-  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white"/>
-  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
-  <img src="https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visual-studio-code&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white"/>
-</p>
+</div>
 
 ---
 
 ## 🚀 Featured Projects
 
-### 🔗 URL Shortener
-
-A full-stack URL shortening API built from the ground up.
-
-**Features:**
-
-* 🔐 User signup & login
-* 🎟️ JWT authentication
-* 🛡️ Authentication middleware
-* 🔗 Create short URLs
-* 📋 Get user's URLs
-* 🗑️ Delete URLs
-* ↪️ Short URL redirection
-
-**Tech:** Node.js • Express.js • PostgreSQL • Drizzle ORM • JWT
-
----
-
-### 🧠 SensiQ
-
-An inclusive e-learning project combining web development with AI and computer vision to create a more accessible learning experience.
-
-**Tech:** Python • TensorFlow/PyTorch • OpenCV • React • Node.js • MongoDB
-
----
-
-### 🎨 UIForge
-
-A custom UI/CSS library inspired by the internal architecture of libraries such as Bootstrap.
-
-The goal is not simply to copy an existing framework, but to understand **how a CSS framework is designed internally** and build my own system.
-
-Currently exploring:
-
-* 🎨 Color systems
-* 📐 Grid system
-* 📏 Spacing utilities
-* 🧩 Utility classes
-* 🌈 Custom themes
-* 🛠️ SCSS architecture
-* 📦 Reusable components
-
-**Tech:** HTML • CSS • JavaScript • SCSS • Vite
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3 align="center">🎨 UIForge</h3>
+      <p>A custom, architectural UI/CSS library built to understand how production frameworks like Bootstrap structure layout systems, utilities, and components under the hood.</p>
+      <b>Key Explorations:</b>
+      <ul>
+        <li>📐 Dynamic 12-column grid & breakpoint system</li>
+        <li>🎨 Scalable HSL color & theme tokens</li>
+        <li>🛠️ Modular SCSS architecture & mixins</li>
+        <li>📦 Production-ready reusable UI components</li>
+      </ul>
+      <p><b>Tech:</b> <code>HTML</code> • <code>SCSS</code> • <code>JavaScript</code> • <code>Vite</code></p>
+    </td>
+    <td width="50%" valign="top">
+      <h3 align="center">🔗 Full-Stack URL Shortener</h3>
+      <p>A robust URL shortening microservice and API with complete authentication, session management, and redirection analytics.</p>
+      <b>Features:</b>
+      <ul>
+        <li>🔐 Secure Auth: User signup/login with hashed passwords</li>
+        <li>🎟️ JWT-authenticated route middleware</li>
+        <li>📋 Complete CRUD operations for user URLs</li>
+        <li>⚡ Fast redirect engine with error handling</li>
+      </ul>
+      <p><b>Tech:</b> <code>Node.js</code> • <code>Express.js</code> • <code>PostgreSQL</code> • <code>Drizzle ORM</code> • <code>JWT</code></p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2" valign="top">
+      <h3 align="center">🧠 SensiQ</h3>
+      <p align="center">An inclusive, AI-powered e-learning platform bridging modern web applications with computer vision to deliver accessible learning environments.</p>
+      <p align="center"><b>Tech Stack:</b> <code>Python</code> • <code>OpenCV</code> • <code>TensorFlow / PyTorch</code> • <code>React</code> • <code>Node.js</code> • <code>MongoDB</code></p>
+    </td>
+  </tr>
+</table>
 
 ---
 
-## 🌱 Currently Learning
+## 🌱 Currently Deep Diving
 
-```text
-React.js
-Node.js & Express.js
-Backend Development
-DSA & Problem Solving
-SCSS & CSS Architecture
-UI Library Architecture
-```
-
-I'm especially interested in understanding **why things work**, rather than only memorizing how to use them.
-
----
-
-## 🧩 What I'm Interested In
-
-```text
-🌐 Full-Stack Development
-🤖 Artificial Intelligence
-🎨 UI / UX & Design Systems
-🛠️ Developer Tools
-📦 Reusable Libraries
-💡 Real-World Problem Solving
-```
-
----
-
-## 📊 GitHub Stats
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=tokyonight&hide_border=true" height="170"/>
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=YOUR_USERNAME&theme=tokyonight&hide_border=true" height="170"/>
-</p>
-
----
-
-## 💻 Most Used Languages
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&theme=tokyonight&hide_border=true"/>
-</p>
-
----
-
-## 🐍 My Contributions
-
-<p align="center">
-  <img src="https://raw.githubusercontent.com/platane/snk/output/github-contribution-grid-snake.svg" alt="GitHub contribution snake animation"/>
-</p>
-
----
-
-## 🎯 My Developer Journey
-
-```text
-Learn
-  ↓
-Build
-  ↓
-Break Things
-  ↓
-Debug
-  ↓
-Understand
-  ↓
-Build Better
-  ↓
-Repeat 🔁
-```
-
----
-
-## 📌 2026 Goals
-
-* 🚀 Become a strong Full-Stack Developer
-* ⚛️ Build production-ready React applications
-* 🔧 Strengthen backend development
-* 🧩 Improve DSA & problem-solving skills
-* 🎨 Build and improve UIForge
-* 🤖 Explore practical AI applications
-* 💼 Start my professional software development career
-* 🌱 Stay consistent with learning and building
-
----
-
-## 🤝 Let's Connect
-
-<p align="center">
-  <a href="https://github.com/YOUR_USERNAME">
-    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
-  </a>
-  <a href="https://www.linkedin.com/">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
-  </a>
-</p>
-
----
-
-<p align="center">
-  ✨ <b>Code • Learn • Build • Repeat</b> ✨
-</p>
-
-<p align="center">
-  Thanks for stopping by! 💜
-</p>
+```bash
+diksha@developer:~$ cat current_focus.json
+{
+  "skills": [
+    "Full-Stack React Architecture",
+    "Node.js Internals & Resilient Backends",
+    "Data Structures & Algorithmic Problem Solving",
+    "Scalable SCSS / Design System Architecture"
+  ],
+  "motto": "Understand *why* things work, don't just memorize *how* to call them."
+}
